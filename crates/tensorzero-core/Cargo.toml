@@ -59,7 +59,7 @@ durable = { workspace = true }
 futures = { workspace = true }
 futures-core = "0.3.30"
 hex = "0.4.3"
-itertools = "0.14.0"
+itertools = "0.15.0"
 json-pointer = { workspace = true }
 jsonschema = "0.46.5"
 jsonwebtoken = { version = "10.4", features = ["aws_lc_rs"] }
